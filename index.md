@@ -15,3 +15,7 @@ Mail Triage 是一個個人使用的 Gmail 信箱整理小工具：每天掃描�
 [隱私權政策 Privacy Policy](privacy.html)
 
 聯絡信箱：happinesswhatever1030@gmail.com
+
+---
+
+Made by Chrissy Liu
